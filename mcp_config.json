@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "erp": {
+      "serverUrl": "https://api.bravelo.com.br/mcp",
+      "oauth": {
+        "clientId": "bravelo-antigravity"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bravelo",
+  "displayName": "Bravelo",
+  "version": "1.0.0",
+  "description": "ERP para sellers de marketplace: consulte pedidos, catálogo, estoque, promoções, NF-e e gestão da sua loja Bravelo direto no Antigravity.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Bravelo",
+    "url": "https://www.bravelo.com.br"
+  },
+  "homepage": "https://www.bravelo.com.br",
+  "repository": "https://github.com/dev-bravelo/bravelo-antigravity-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "bravelo",
+    "erp",
+    "marketplace",
+    "shopee",
+    "mercado-livre",
+    "tiktok-shop",
+    "shein",
+    "ecommerce",
+    "nfe"
+  ],
+  "suggestedPrompts": [
+    "Analise quantos pedidos tenho para enviar.",
+    "Mostre a saúde das minhas lojas conectadas e se há pendências urgentes.",
+    "Liste os anúncios com falhas, pendências de vínculo ou melhorias sugeridas."
+  ]
+}
